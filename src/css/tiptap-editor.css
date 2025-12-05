@@ -1,0 +1,234 @@
+/* ACF Tiptap Editor Styles */
+
+.acf-tiptap-editor-wrapper {
+  margin: 0;
+}
+
+.acf-tiptap-editor-container {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: #fff;
+  overflow: hidden;
+}
+
+/* Toolbar Styles */
+.tiptap-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 8px;
+  background: #f5f5f5;
+  border-bottom: 1px solid #ddd;
+}
+
+.tiptap-toolbar button,
+.tiptap-toolbar select {
+  padding: 6px 12px;
+  border: 1px solid #ccc;
+  background: #fff;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.tiptap-toolbar button:hover,
+.tiptap-toolbar select:hover {
+  background: #f0f0f0;
+  border-color: #999;
+}
+
+.tiptap-toolbar button.is-active {
+  background: #0073aa;
+  color: #fff;
+  border-color: #0073aa;
+}
+
+.tiptap-toolbar button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.tiptap-toolbar select {
+  min-width: 120px;
+}
+
+/* Editor Content Styles */
+.tiptap-editor {
+  padding: 16px;
+  overflow-y: auto;
+  max-height: 600px;
+}
+
+.tiptap-editor:focus {
+  outline: none;
+}
+
+.tiptap-editor .ProseMirror {
+  outline: none;
+}
+
+.tiptap-editor .ProseMirror > * {
+  margin-bottom: 16px;
+}
+
+.tiptap-editor .ProseMirror > *:last-child {
+  margin-bottom: 0;
+}
+
+/* Typography */
+.tiptap-editor h1 {
+  font-size: 2em;
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+.tiptap-editor h2 {
+  font-size: 1.5em;
+  font-weight: bold;
+  line-height: 1.3;
+}
+
+.tiptap-editor h3 {
+  font-size: 1.25em;
+  font-weight: bold;
+  line-height: 1.4;
+}
+
+.tiptap-editor h4 {
+  font-size: 1.1em;
+  font-weight: bold;
+  line-height: 1.4;
+}
+
+.tiptap-editor h5 {
+  font-size: 1em;
+  font-weight: bold;
+  line-height: 1.4;
+}
+
+.tiptap-editor h6 {
+  font-size: 0.9em;
+  font-weight: bold;
+  line-height: 1.4;
+}
+
+.tiptap-editor p {
+  line-height: 1.6;
+}
+
+/* Lists */
+.tiptap-editor ul,
+.tiptap-editor ol {
+  padding-left: 24px;
+  line-height: 1.6;
+}
+
+.tiptap-editor ul {
+  list-style-type: disc;
+}
+
+.tiptap-editor ol {
+  list-style-type: decimal;
+}
+
+.tiptap-editor li {
+  margin-bottom: 4px;
+}
+
+/* Blockquote */
+.tiptap-editor blockquote {
+  border-left: 4px solid #ddd;
+  padding-left: 16px;
+  margin-left: 0;
+  font-style: italic;
+  color: #666;
+}
+
+/* Code */
+.tiptap-editor code {
+  background: #f5f5f5;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.9em;
+}
+
+.tiptap-editor pre {
+  background: #f5f5f5;
+  padding: 16px;
+  border-radius: 4px;
+  overflow-x: auto;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.9em;
+  line-height: 1.4;
+}
+
+.tiptap-editor pre code {
+  background: none;
+  padding: 0;
+}
+
+/* Links */
+.tiptap-editor a {
+  color: #0073aa;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.tiptap-editor a:hover {
+  color: #005177;
+}
+
+/* Images */
+.tiptap-editor img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 16px 0;
+  border-radius: 4px;
+}
+
+/* Horizontal Rule */
+.tiptap-editor hr {
+  border: none;
+  border-top: 2px solid #ddd;
+  margin: 24px 0;
+}
+
+/* Text Formatting */
+.tiptap-editor strong {
+  font-weight: bold;
+}
+
+.tiptap-editor em {
+  font-style: italic;
+}
+
+.tiptap-editor u {
+  text-decoration: underline;
+}
+
+.tiptap-editor s {
+  text-decoration: line-through;
+}
+
+/* Placeholder */
+.tiptap-editor .ProseMirror p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  float: left;
+  color: #aaa;
+  pointer-events: none;
+  height: 0;
+}
+
+/* Selection */
+.tiptap-editor .ProseMirror ::selection {
+  background: rgba(0, 115, 170, 0.2);
+}
+
+/* Focus styles */
+.acf-tiptap-editor-container:focus-within {
+  border-color: #0073aa;
+  box-shadow: 0 0 0 1px #0073aa;
+}
